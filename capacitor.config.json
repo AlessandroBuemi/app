@@ -1,0 +1,34 @@
+{
+  "appId": "com.alessandrobuemi.quickshifter",
+  "appName": "QuickShifter",
+  "webDir": "www",
+  "backgroundColor": "#0a0a0c",
+  "android": {
+    "backgroundColor": "#0a0a0c"
+  },
+  "ios": {
+    "backgroundColor": "#0a0a0c",
+    "contentInset": "never"
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchAutoHide": false,
+      "launchShowDuration": 3000,
+      "backgroundColor": "#0a0a0c",
+      "showSpinner": false
+    },
+    "SystemBars": {
+      "insetsHandling": "native",
+      "initialViewportFitValueHint": "cover",
+      "style": "DARK"
+    },
+    "BluetoothLe": {
+      "displayStrings": {
+        "scanning": "Cerco la centralina…",
+        "cancel": "Annulla",
+        "availableDevices": "Centraline trovate",
+        "noDeviceFound": "Nessuna centralina trovata: accendila e riprova"
+      }
+    }
+  }
+}
